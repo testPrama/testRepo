@@ -2,6 +2,7 @@ const http = require("node:http");
 const fs = require("node:fs");
 const { execSync } = require("node:child_process");
 
+// Re-trigger review with Minimum severity set to Low and above (all)
 function handleRequest(req, res) {
   const url = new URL(req.url, "http://localhost");
   if (url.pathname === "/dns") {
